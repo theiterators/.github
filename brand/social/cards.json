@@ -3,6 +3,8 @@
   "cards": [
     {
       "repo": "baklava",
+      "logo": "logos/baklava.png",
+      "url": "iteratorshq.com/open-source/baklava",
       "line": "Your HTTP tests write the API docs and the typed clients.",
       "code": [
         "onRequest(pathParameters = 1L)",
@@ -13,6 +15,8 @@
     },
     {
       "repo": "kebs",
+      "logo": "logos/kebs.png",
+      "url": "iteratorshq.com/open-source/kebs",
       "line": "No hand-written codecs or mappings for your own types.",
       "code": [
         "case class UserId(value: String) extends AnyVal",
@@ -23,6 +27,8 @@
     },
     {
       "repo": "sealed-monad",
+      "logo": "logos/sealed-monad.png",
+      "url": "iteratorshq.com/open-source/sealed-monad",
       "line": "Business logic with many outcomes, read top to bottom.",
       "code": [
         "(for {",
@@ -34,6 +40,8 @@
     },
     {
       "repo": "http4s-stir",
+      "logo": "logos/http4s-stir.png",
+      "url": "iteratorshq.com/open-source/http4s-stir",
       "line": "Keep the Pekko HTTP routing style when you move to http4s.",
       "code": [
         "{{pathPrefix}}(\"item\" / LongNumber) { id =>",
